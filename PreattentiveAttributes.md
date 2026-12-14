@@ -3,7 +3,7 @@ The act of “seeing” a chart or table used for data visualization involves a 
 
 The process of visual perception is related to how memory works in our brain. At a very high level, there are three forms of memory that affect visual perception:
 
-- Iconic memory: is the most quickly processed form of memory. 
+- Iconic memory: is the most quickly processed form of memory. Information stored in iconic memory is processed automatically, and the information is held there for less than a second.
 - Short-term memory: holds information for about a minute, and our minds accomplish this by chunking, or grouping, similar pieces of information together.
 - Long-term memory: is where we store information for an extended amount of time.
 
