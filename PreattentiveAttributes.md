@@ -18,3 +18,4 @@ This makes it easier for the audience to interpret the visualization with less e
 - spatial positioning, and 
 - movement. 
 
+![alt text](image.png)
