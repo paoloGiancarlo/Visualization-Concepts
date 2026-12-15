@@ -158,31 +158,3 @@ functions and industries.
 Develop an understanding of fundamental Data Analytics concepts and
 recognize how data visualization transforms information into actionable
 business insights.
-
-**Data + Analysis + Visualization = Better Decisions**
-
-------------------------------------------------------------------------
-
-*This material is part of my Data Analytics learning journey, focusing
-on analytical thinking, data interpretation, and business intelligence.*
-
-## Repository Image
-
-To display the infographic on the GitHub repository's main page, save it
-in an `images` folder and add this Markdown:
-
-``` markdown
-![Data Analytics – Turning Data into Insight](images/data-analytics-infographic.png)
-```
-
-Suggested repository structure:
-
-``` text
-Data-Analytics-Fundamentals/
-├── README.md
-├── images/
-│   └── data-analytics-infographic.png
-└── notes/
-    └── data-analytics-concepts.md
-```
-
