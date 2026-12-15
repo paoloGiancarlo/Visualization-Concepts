@@ -1,4 +1,4 @@
-# 📊 Data Analytics -- Turning Data into Insight
+# Data Analytics -- Turning Data into Insight
 
 ## Overview
 
@@ -18,28 +18,11 @@ applications across various industries.
 
 There are three main types of analytics:
 
-  -----------------------------------------------------------------------
-  Type              Key Question      Purpose           Example
-  ----------------- ----------------- ----------------- -----------------
-  **Descriptive     What happened?    Summarizes        March sales were
-  Analytics**                         historical data   \$550,000.
-                                      and identifies    
-                                      key performance   
-                                      indicators        
-                                      (KPIs).           
-
-  **Predictive      What might        Uses statistical  April sales could
-  Analytics**       happen?           models and        reach \$640,000.
-                                      historical data   
-                                      to forecast       
-                                      future outcomes.  
-
-  **Prescriptive    What should we    Recommends        Increase
-  Analytics**       do?               actions and       inventory to meet
-                                      strategies based  expected demand.
-                                      on analytical     
-                                      results.          
-  -----------------------------------------------------------------------
+| Type | Key Question | Purpose | Example |
+|---|---|---|---|
+| **Descriptive Analytics** | What happened? | Summarizes historical data and identifies key performance indicators (KPIs). | March sales were **$550,000**. |
+| **Predictive Analytics** | What might happen? | Uses statistical models and historical data to forecast future outcomes. | April sales could reach **$640,000**. |
+| **Prescriptive Analytics** | What should we do? | Recommends actions and strategies based on analytical results. | Increase inventory to meet expected demand. |
 
 ## 2. Why Visualize Data? -- Two Main Purposes
 
@@ -95,51 +78,29 @@ Example: Monthly sales from January to March.
 
 Big Data is commonly described through four characteristics:
 
-  -----------------------------------------------------------------------
-  Characteristic          Description             Example
-  ----------------------- ----------------------- -----------------------
-  **Volume**              Large amounts of data   Millions of sales
-                          generated and stored.   transactions.
-
-  **Velocity**            Speed at which data is  Real-time website
-                          generated, collected,   activity.
-                          and processed.          
-
-  **Variety**             Different formats and   Text, images, videos,
-                          types of data.          and transactions.
-
-  **Veracity**            Reliability, accuracy,  Accurate and
-                          and quality of data.    trustworthy customer
-                                                  information.
-  -----------------------------------------------------------------------
+| Characteristic | Description | Example |
+|---|---|---|
+| **Volume** | Large amounts of data generated and stored. | Millions of sales transactions. |
+| **Velocity** | Speed at which data is generated, collected, and processed. | Real-time website activity. |
+| **Variety** | Different formats and types of data. | Text, images, videos, and transactions. |
+| **Veracity** | Reliability, accuracy, and quality of data. | Accurate and trustworthy customer information. |
 
 ## 5. Data Visualization in Practice
 
 Data analytics and visualization are used across different business
 functions and industries.
+## Analytical Questions by Department
 
-  -----------------------------------------------------------------------
-  Department                          Analytical Question
-  ----------------------------------- -----------------------------------
-  **Accounting**                      Are expenses over budget?
-
-  **Finance**                         How are investments performing?
-
-  **Human Resources**                 Which department has the highest
-                                      employee turnover?
-
-  **Marketing**                       Which campaign generates the most
-                                      sales?
-
-  **Operations**                      Are orders being delivered on time?
-
-  **Engineering**                     Is equipment operating within
-                                      acceptable limits?
-
-  **Sciences**                        How are two variables related?
-
-  **Sports**                          How has player performance changed?
-  -----------------------------------------------------------------------
+| Department | Analytical Question |
+|:-----------|:--------------------|
+| **Accounting** | Are expenses over budget? |
+| **Finance** | How are investments performing? |
+| **Human Resources** | Which department has the highest employee turnover? |
+| **Marketing** | Which campaign generates the most sales? |
+| **Operations** | Are orders being delivered on time? |
+| **Engineering** | Is equipment operating within acceptable limits? |
+| **Sciences** | How are two variables related? |
+| **Sports** | How has player performance changed? |
 
 ## 6. Key Takeaways
 
@@ -158,3 +119,5 @@ functions and industries.
 Develop an understanding of fundamental Data Analytics concepts and
 recognize how data visualization transforms information into actionable
 business insights.
+
+
